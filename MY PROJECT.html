@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project Pro</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #60a5fa;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px 60px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #60a5fa;
+        }
+
+        .hero p {
+            color: #94a3b8;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .projects {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 20px 80px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: #111c30;
+            border: 1px solid #24344d;
+            border-radius: 20px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #60a5fa;
+            box-shadow: 0 10px 30px #2563eb22;
+        }
+
+        .number {
+            font-size: 45px;
+            font-weight: bold;
+            color: #60a5fa;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .card p {
+            color: #94a3b8;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 22px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #3b82f6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            border-top: 1px solid #1e293b;
+        }
+
+        @media (max-width: 800px) {
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MY <span>PROJECT PRO</span></div>
+
+    <nav>
+        <a href="#">Басты бет</a>
+        <a href="#projects">Жобалар</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>MY <span>PROJECT PRO</span></h1>
+    <p>
+        Менің жеке веб-жобаларым.<br>
+        Үш жобамен танысып, қалағаныңды аш.
+    </p>
+</section>
+
+<section class="projects" id="projects">
+    <h2 class="section-title">Менің жобаларым</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="number">01</div>
+            <h2>1-жоба</h2>
+            <p>Бірінші веб-жобам. Сайтпен танысу үшін төмендегі батырманы бас.</p>
+            <a class="button" href="project1/index.html">Жобаны ашу →</a>
+        </div>
+
+        <div class="card">
+            <div class="number">02</div>
+            <h2>2-жоба</h2>
+            <p>Екінші веб-жобам. Бұл бөлімде келесі сайт орналасқан.</p>
+            <a class="button" href="project2/index.html">Жобаны ашу →</a>
+        </div>
+
+        <div class="card">
+            <div class="number">03</div>
+            <h2>3-жоба</h2>
+            <p>Үшінші веб-жобам. Қалаған жобаны таңдап, сайтқа кір.</p>
+            <a class="button" href="project3/index.html">Жобаны ашу →</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 My Project Pro | Менің жеке жобаларым
+</footer>
+
+</body>
+</html>
